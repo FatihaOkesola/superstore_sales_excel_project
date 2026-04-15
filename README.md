@@ -44,7 +44,7 @@ The analysis is built in Excel using pivot tables, charts, and slicers, with a f
 
 ### Trends Analysis
 
-## ![Trends Analysis](Trend_Analysis.png)
+![Trends Analysis](Trend_Analysis.png)
 
 ## Key Insights
 
